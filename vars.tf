@@ -1,0 +1,9 @@
+variable "env" {}
+variable "ami" {}
+variable "region" {}
+variable "instance_type" {}
+variable "key_name" {}
+variable "subnet_id" {}
+variable "private_subnet_id" {}
+variable "sg_id" {}
+variable "vpc_name" {}
